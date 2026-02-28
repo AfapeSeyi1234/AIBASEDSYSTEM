@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+        Reports with Manual Entry - Babcock University AI Food Management
+    </title>
+    <link rel="stylesheet" href="css/Reports.css">
+</head>
+
+<body>
+    <div class="app">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo">
+                    <img src="images/babcock-university-logo.jpg" alt="Babcock University Logo" />
+                </div>
+                <h2>AI Food Management<br /><span style="color: var(--secondary)">Admin Console</span></h2>
+            </div>
+            <nav>
+                <a href="Dashboard.html">
+                    <img class="icon" src="images/dashboard.svg" alt="dashboard" /> Dashboard
+                </a>
+                <a href="PredictDemand.html">
+                    <img class="icon" src="images/predict.svg" alt="predict" /> Predict Demand
+                </a>
+                <a href="Reports.html" class="active">
+                    <img class="icon" src="images/reports.svg" alt="reports" /> View Reports
+                </a>
+                <a href="#">
+                    <img class="icon" src="images/data.svg" alt="data" /> Manage Data
+                </a>
+                <a href="Profile.html">
+                    <img class="icon" src="images/profile.svg" alt="profile" /> Profile
+                </a>
+            </nav>
+            <div class="profile">
+                <div class="user">
+                    <img id="sidebar-avatar" src="images/profile.svg" alt="Admin Profile"
+                        style="width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--secondary); background: #fff; object-fit: cover;" />
+                    <div>
+                        <div id="sidebar-name" style="font-weight: 700; font-size: 12px"></div>
+                        <div id="sidebar-department"
+                            style="font-size: 10px; color: rgba(255,255,255,0.7); text-transform: uppercase; letter-spacing: 0.08em;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+        <!-- Main Content -->
+        <main>
+            <header>
+                <div>
+                    <h1 style="margin: 0; color: var(--primary); font-size: 20px">Reports with Manual Entry</h1>
+                </div>
+                <div style="display: flex; align-items: center; gap: 16px">
+                    <button id="logout-btn"
+                        style="background: var(--primary); color: #fff; border: none; border-radius: 8px; padding: 10px 20px; font-weight: 600; font-size: 15px; cursor: pointer;">Sign
+                        Out</button>
+                </div>
+            </header>
+            <div class="content">
+                <!-- Data Table -->
+                <div class="table-wrapper">
+                    <div style="
+                padding: 16px;
+                border-bottom: 1px solid #e0e7ff;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+              ">
+                        <h3 style="margin: 0; color: var(--primary)">Consumption Logs</h3>
+                    </div>
+                    <div style="overflow-x: auto">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Day</th>
+                                    <th>Meal Type</th>
+                                    <th>Food Prepared</th>
+                                    <th>Quantity Produced</th>
+                                    <th>Expected Students</th>
+                                    <th style="text-align: right">Food Wasted</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div style="font-weight: 700">Oct 24, 2023</div>
+                                        <div style="font-size: 11px; color: #64748b">Tuesday</div>
+                                    </td>
+                                    <td>
+                                        <span style="
+                          background: #dbeafe;
+                          color: #1e40af;
+                          padding: 4px 8px;
+                          border-radius: 4px;
+                          font-size: 11px;
+                          font-weight: 700;
+                        ">Breakfast</span>
+                                    </td>
+                                    <td>Pap & Akara</td>
+                                    <td>5 coolers</td>
+                                    <td>480</td>
+                                    <td style="text-align: right">
+                                        <span style="font-weight: 700">0.5 coolers</span> 📈
+                                    </td>
+                                </tr>
+                                <tr style="background: #f8fafc">
+                                    <td>
+                                        <div style="font-weight: 700">Oct 24, 2023</div>
+                                        <div style="font-size: 11px; color: #64748b">Tuesday</div>
+                                    </td>
+                                    <td>
+                                        <span style="
+                          background: #fef3c7;
+                          color: #92400e;
+                          padding: 4px 8px;
+                          border-radius: 4px;
+                          font-size: 11px;
+                          font-weight: 700;
+                        ">Lunch</span>
+                                    </td>
+                                    <td>Jollof Rice & Stew</td>
+                                    <td>8 coolers</td>
+                                    <td>750</td>
+                                    <td style="text-align: right; color: #16a34a">
+                                        <span style="font-weight: 700">1 cooler</span> 📉
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div style="font-weight: 700">Oct 24, 2023</div>
+                                        <div style="font-size: 11px; color: #64748b">Tuesday</div>
+                                    </td>
+                                    <td>
+                                        <span style="
+                          background: #f3e8ff;
+                          color: #7e22ce;
+                          padding: 4px 8px;
+                          border-radius: 4px;
+                          font-size: 11px;
+                          font-weight: 700;
+                        ">Dinner</span>
+                                    </td>
+                                    <td>Rice & Beans</td>
+                                    <td>6 coolers</td>
+                                    <td>580</td>
+                                    <td style="text-align: right; color: #dc2626">
+                                        <span style="font-weight: 700">1.5 coolers</span> ⚠️
+                                    </td>
+                                </tr>
+                                <tr style="background: #f8fafc">
+                                    <td>
+                                        <div style="font-weight: 700">Oct 23, 2023</div>
+                                        <div style="font-size: 11px; color: #64748b">Monday</div>
+                                    </td>
+                                    <td>
+                                        <span style="
+                          background: #dbeafe;
+                          color: #1e40af;
+                          padding: 4px 8px;
+                          border-radius: 4px;
+                          font-size: 11px;
+                          font-weight: 700;
+                        ">Breakfast</span>
+                                    </td>
+                                    <td>Cornflakes & Bread</td>
+                                    <td>4 coolers</td>
+                                    <td>490</td>
+                                    <td style="text-align: right; color: #94a3b8">
+                                        <em>Pending entry</em>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div style="
+                padding: 12px 16px;
+                background: #f8fafc;
+                border-top: 1px solid #e0e7ff;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                font-size: 13px;
+              ">
+                        <span style="color: #64748b">Showing 1 to 4 of 93 entries</span>
+                        <div style="display: flex; gap: 4px">
+                            <button style="padding: 6px 8px">◀</button>
+                            <button class="primary" style="padding: 6px 8px; background: var(--primary)">
+                                1
+                            </button>
+                            <button style="padding: 6px 8px">2</button>
+                            <button style="padding: 6px 8px">3</button>
+                            <span style="color: #94a3b8">...</span>
+                            <button style="padding: 6px 8px">▶</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Statistics Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: #f0f9ff; color: var(--primary)">
+                            📝
+                        </div>
+                        <div>
+                            <div class="stat-label">Entries Needed</div>
+                            <div class="stat-value">12 Rows</div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: #ecfdf5; color: #16a34a">
+                            ✅
+                        </div>
+                        <div>
+                            <div class="stat-label">Completed Today</div>
+                            <div class="stat-value">2 / 3 Meals</div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: #fffbeb; color: #b45309">
+                            ⚠️
+                        </div>
+                        <div>
+                            <div class="stat-label">Data Discrepancy</div>
+                            <div class="stat-value">4.2%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <!-- Logout Confirmation Modal -->
+    <div id="logout-modal-overlay" class="modal-overlay">
+        <div class="logout-modal">
+            <div style="font-size: 40px; margin-bottom: 16px;">👋</div>
+            <h3>Ready to Leave?</h3>
+            <p>Are you sure you want to sign out of your administrative account?</p>
+            <div class="modal-buttons">
+                <button class="btn-logout-cancel" id="cancel-logout">Stay Logged In</button>
+                <button class="btn-logout-confirm" id="confirm-logout">Yes, Sign Out</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/Dashboard.js"></script>
+</body>
+
+</html>
